@@ -39,7 +39,6 @@ failure mode worth checking first.
 Running the command above writes a 1200x630 PNG, the same layout used for the
 covers on my service listings.
 
-## How this was built
+## Author
 
-AI-assisted: written and reviewed with an AI assistant, then checked by eye on
-the generated image before use.
+Bavly M Nakhnoukh ([@bavlymnakhnoukh-cyber](https://github.com/bavlymnakhnoukh-cyber)).
